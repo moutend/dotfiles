@@ -3,3 +3,5 @@
 **/.Trash
 **/Thumbs.db
 **/cover.out
+
+**/.claude/settings.local.json
